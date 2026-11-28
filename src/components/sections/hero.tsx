@@ -26,31 +26,30 @@ export function Hero() {
           </p>
           <div className="rule-gold my-7" />
           <p className="max-w-xl text-base leading-relaxed text-paper-dim sm:text-lg">
-            The <strong className="font-semibold text-paper">Scorecard Stress Test</strong> simulates your own reporting chain and scorecard under a slow-developing problem, and shows where bad news stalls on its way up. In a simulated plant, every plant manager knew in week 1. The scorecard decided whether the failing press came out in week 1.2 or week 2.8.
+            Start with the two free diagnostics. See where your organization stands across the five elements, then look at your own contribution. Then read the book.
           </p>
-          <div className="mt-9 flex flex-wrap gap-3">
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button asChild>
-              <a href="/stress-test">
-                See the Scorecard Stress Test
+              <a href={LINKS.diagnostic} target="_blank" rel="noreferrer">
+                Courage Economy Diagnostic
                 <ArrowUpRight className="size-4" />
               </a>
             </Button>
             <Button asChild variant="outline">
-              <a href="/downloads/Scorecard_Stress_Test_Sample_Readout.pdf" download>
-                Download a sample report
+              <a href={LINKS.inventory} target="_blank" rel="noreferrer">
+                Lie Economy Inventory
+                <ArrowUpRight className="size-4" />
+              </a>
+            </Button>
+            <Button asChild variant="outline">
+              <a href={LINKS.amazon} target="_blank" rel="noreferrer">
+                Read the book
+                <ArrowUpRight className="size-4" />
               </a>
             </Button>
           </div>
           <p className="mt-5 text-sm text-paper-dim">
-            Or start smaller:{" "}
-            <a href={LINKS.diagnostic} target="_blank" rel="noreferrer" className="text-gold underline-offset-4 hover:underline">
-              take the free diagnostic
-            </a>{" "}
-            or{" "}
-            <a href={LINKS.amazon} target="_blank" rel="noreferrer" className="text-gold underline-offset-4 hover:underline">
-              read the book
-            </a>
-            .
+            Two public tools. Then the book. Then the work.
           </p>
           <HeroProof />
           <p className="mt-8 text-sm tracking-wide text-muted">{SITE.sequence}</p>
