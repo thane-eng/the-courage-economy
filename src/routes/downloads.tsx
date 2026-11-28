@@ -18,6 +18,18 @@ export const Route = createFileRoute("/downloads")({
 
 const RESOURCES = [
   {
+    title: "Monitoring the Organizational Lie Economy",
+    description: "Behavioral radar for VPs and Directors. Discern who is gaming the system, protecting optics, or advancing personal gain versus who treats the important work as non-negotiable.",
+    file: "Lie_Economy_Monitoring_Job_Aid.pdf",
+    type: "PDF",
+  },
+  {
+    title: "Leader Self-Assessment: Contribution to the Lie Economy",
+    description: "How you enable climbers and prefer comfort over truth. A structured mirror for examining the preferences and rewards that sustain the Lie Economy in your span of control.",
+    file: "Lie_Economy_Self_Assessment_Job_Aid.pdf",
+    type: "PDF",
+  },
+  {
     title: "The Scorecard and the Climbers",
     description: "Case study: a simulated plant run twenty times. What scorecards do to bad news, and what ambitious people do to scorecards.",
     file: "The_Scorecard_and_the_Climbers.pdf",
