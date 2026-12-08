@@ -13,7 +13,7 @@ export function Book() {
           <BookObject size="inline" />
         </Reveal>
         <Reveal delay={80}>
-          <p className="eyebrow">The book · 05</p>
+          <p className="eyebrow">The book</p>
           <h2 className="font-display mt-4 text-section tracking-display text-ink">
             {SITE.fullTitle}
           </h2>

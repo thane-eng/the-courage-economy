@@ -24,7 +24,89 @@ export const LINKS = {
   contact: "/contact",
   calendly: "https://calendly.com/thanebellomo",
   nameSite: "https://thanebellomo.com",
+  turnaroundCase: "/downloads/Site_Turnaround_Case_Study.pdf",
 } as const;
+
+export const SYMPTOMS = [
+  {
+    title: "Distrust",
+    body: "People hear one thing in the all-hands and another in the hallway. They stop believing leadership, and leadership stops hearing the truth.",
+  },
+  {
+    title: "Slow innovation",
+    body: "Ideas die in the meeting before the meeting. Nobody challenges the plan, so the plan never gets better.",
+  },
+  {
+    title: "Teams that agree and don’t deliver",
+    body: "Everyone nods, nobody commits, and the same decision comes back three months later.",
+  },
+  {
+    title: "Turnover of the people you can least afford to lose",
+    body: "Your best people speak up first. When it costs them, they leave first.",
+  },
+] as const;
+
+export const CHANGES = [
+  {
+    title: "Bad news arrives earlier",
+    body: "Problems reach the people who can act while there is still time to act.",
+  },
+  {
+    title: "Decisions stick",
+    body: "Disagreement happens in the room, so it doesn’t come back later.",
+  },
+  {
+    title: "Ideas get tested, not buried",
+    body: "Challenge is expected, so plans improve before they launch.",
+  },
+  {
+    title: "Your best people stay",
+    body: "Speaking up stops being a career risk.",
+  },
+] as const;
+
+export const OFFERS = [
+  {
+    step: "01",
+    name: "Courage Economy Diagnostic",
+    time: "20 minutes",
+    price: "Free",
+    body: "35 questions across the five elements, with an estimate of what silence is costing your organization each year.",
+    cta: "Take the diagnostic",
+    href: LINKS.diagnostic,
+    external: true,
+  },
+  {
+    step: "02",
+    name: "Courage Economy Readout",
+    time: "3–4 weeks · about 15 leaders",
+    price: "$12,500–$15,000",
+    body: "The diagnostic and Lie Economy Inventory for your leadership team, 5–6 confidential interviews, a review of your real scorecard and escalation rules, a written readout of the official versus the lived scorecard, and a half-day redesign session.",
+    cta: "Book a call",
+    href: LINKS.calendly,
+    external: true,
+  },
+  {
+    step: "03",
+    name: "Courage Economy Intervention",
+    time: "6 months",
+    price: "$45,000",
+    body: "The four stages: diagnosis, incentives assessment, designing productive struggle, and monitoring progress. Re-measured at the end so you see what changed.",
+    cta: "Book a call",
+    href: LINKS.calendly,
+    external: true,
+  },
+  {
+    step: "04",
+    name: "Courage Leadership Coaching",
+    time: "Ongoing",
+    price: "$7,500 / month",
+    body: "Bi-weekly coaching sessions with your senior team to keep the changes in place, with periodic re-measurement.",
+    cta: "Book a call",
+    href: LINKS.calendly,
+    external: true,
+  },
+] as const;
 
 export const NAV = [
   { href: "/#idea", label: "The Idea" },
