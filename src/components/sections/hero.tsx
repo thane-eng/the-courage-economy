@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { BookObject } from "@/components/book-object";
 import { HeroProof } from "@/components/endorsement-rotator";
 import { Button } from "@/components/ui/button";
-import { LINKS, SITE } from "@/lib/site";
+import { LINKS } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -16,43 +16,38 @@ export function Hero() {
       />
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-2 lg:gap-16">
         <div>
-          <p className="eyebrow">For nuclear and energy leadership teams</p>
+          <p className="eyebrow">
+            For leadership teams in nuclear, energy, healthcare and manufacturing
+          </p>
           <h1 className="font-display mt-5 text-4xl leading-[1.1] tracking-tight text-balance text-paper sm:text-5xl">
-            Most leadership teams discover the real problem after it has already cost them time, money, or people.
+            Your people already know what’s wrong. The question is why it isn’t
+            reaching you.
           </h1>
           <div className="rule-gold my-7" />
           <p className="max-w-xl text-lg leading-relaxed text-pretty text-paper-dim sm:text-xl">
-            I help them get that information into the room while they can still do something about it.
+            Bad news that arrives late, decisions that get reopened, good people who
+            go quiet and then leave. These aren’t attitude problems. They’re the
+            predictable result of what your organization rewards. The Courage
+            Economy changes that, and measures the change.
           </p>
-          <div className="rule-gold my-7" />
-          <p className="max-w-xl text-base leading-relaxed text-paper-dim sm:text-lg">
-            Start with the two free diagnostics. See where your organization stands across the five elements, then look at your own contribution. Then read the book.
-          </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <Button asChild>
               <a href={LINKS.diagnostic} target="_blank" rel="noreferrer">
-                Courage Economy Diagnostic
+                Take the free diagnostic
                 <ArrowUpRight className="size-4" />
               </a>
             </Button>
             <Button asChild variant="outline">
-              <a href={LINKS.inventory} target="_blank" rel="noreferrer">
-                Lie Economy Inventory
-                <ArrowUpRight className="size-4" />
-              </a>
-            </Button>
-            <Button asChild variant="outline">
-              <a href={LINKS.amazon} target="_blank" rel="noreferrer">
-                Read the book
-                <ArrowUpRight className="size-4" />
+              <a href={LINKS.calendly} target="_blank" rel="noreferrer">
+                Book a 20-minute call
               </a>
             </Button>
           </div>
-          <p className="mt-5 text-sm text-paper-dim">
-            Two public tools. Then the book. Then the work.
+          <p className="mt-4 text-sm text-paper-dim">
+            The diagnostic takes 20 minutes and estimates what silence is costing you
+            each year.
           </p>
           <HeroProof />
-          <p className="mt-8 text-sm tracking-wide text-muted">{SITE.sequence}</p>
         </div>
         <BookObject />
       </div>
