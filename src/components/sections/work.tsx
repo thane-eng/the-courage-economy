@@ -47,7 +47,7 @@ export function Work() {
             </div>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button asChild>
-                <a href={LINKS.contact} target="_blank" rel="noreferrer">
+                <a href={LINKS.contact}>
                   Start a conversation
                   <ArrowUpRight className="size-4" />
                 </a>

@@ -51,7 +51,7 @@ function LieEconomyPage() {
                 Take the Lie Economy Inventory
               </a>
             </Button>
-            <Button asChild variant="outline">
+            <Button asChild variant="outlineInk">
               <a href="/elements">See the five elements</a>
             </Button>
           </div>
