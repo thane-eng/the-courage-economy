@@ -12,6 +12,10 @@ const buttonVariants = cva(
         outline:
           "border border-hairline bg-transparent text-paper hover:border-gold/50 hover:text-gold-bright",
         ghost: "text-paper-dim hover:text-paper",
+        // For light (bg-paper) sections, where the default outline/ghost text would disappear.
+        outlineInk:
+          "border border-ink/30 bg-transparent text-ink hover:border-gold hover:bg-gold/10",
+        ghostInk: "text-ink-soft hover:text-ink",
       },
       size: {
         default: "h-12 px-7",

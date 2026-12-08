@@ -53,7 +53,7 @@ function ElementsPage() {
                 Score your organization
               </a>
             </Button>
-            <Button asChild variant="outline">
+            <Button asChild variant="outlineInk">
               <a href="/book">Read the book</a>
             </Button>
           </div>

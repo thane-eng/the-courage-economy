@@ -88,12 +88,12 @@ function WorkPage() {
                   <ArrowUpRight className="size-4" />
                 </a>
               </Button>
-              <Button asChild variant="outline">
+              <Button asChild variant="outlineInk">
                 <a href={LINKS.contact}>
                   Start a conversation
                 </a>
               </Button>
-              <Button asChild variant="ghost">
+              <Button asChild variant="ghostInk">
                 <a href={LINKS.diagnostic} target="_blank" rel="noreferrer">
                   Take the diagnostic first
                 </a>

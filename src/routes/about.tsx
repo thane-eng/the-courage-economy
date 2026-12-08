@@ -38,7 +38,7 @@ function AboutPage() {
             </p>
             <div className="flex flex-wrap gap-3 pt-4">
               <Button asChild><a href="/work">The work</a></Button>
-              <Button asChild variant="outline">
+              <Button asChild variant="outlineInk">
                 <a href={LINKS.amazon} target="_blank" rel="noreferrer">Available now on Amazon!</a>
               </Button>
             </div>
