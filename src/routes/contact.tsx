@@ -37,9 +37,6 @@ function ContactPage() {
                 <ArrowUpRight className="size-4" />
               </a>
             </Button>
-            <Button asChild variant="outline">
-              <a href="/work">How the work happens</a>
-            </Button>
           </div>
 
           <p>
