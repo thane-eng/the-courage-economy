@@ -36,9 +36,6 @@ function AboutPage() {
             <p>
               He is the author of <em>Teamwork in Talent Development</em>, <em>The Courage to Lead</em>, and {SITE.fullTitle}, available now.
             </p>
-            <p>
-              The personal site remains <a href={LINKS.nameSite} className="underline decoration-gold">thanebellomo.com</a>. This site is the home of the work.
-            </p>
             <div className="flex flex-wrap gap-3 pt-4">
               <Button asChild><a href="/work">The work</a></Button>
               <Button asChild variant="outline">

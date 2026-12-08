@@ -21,7 +21,7 @@ export const LINKS = {
   youtube: "https://www.youtube.com/@thanebellomo",
   linkedin: "https://www.linkedin.com/in/thanebellomo/",
   amazon: "https://www.amazon.com/dp/B0H9Y56TPG",
-  contact: "https://thanebellomo.com/contact/",
+  contact: "/contact",
   calendly: "https://calendly.com/thanebellomo",
   nameSite: "https://thanebellomo.com",
 } as const;

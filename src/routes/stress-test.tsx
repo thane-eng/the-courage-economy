@@ -348,7 +348,7 @@ function StressTestPage() {
                 </a>
               </Button>
               <Button asChild variant="ghost">
-                <a href={LINKS.contact} target="_blank" rel="noreferrer">
+                <a href={LINKS.contact}>
                   Start a conversation
                 </a>
               </Button>
