@@ -18,6 +18,7 @@ import { Route as DownloadsRouteImport } from './routes/downloads'
 import { Route as ElementsRouteImport } from './routes/elements'
 import { Route as FieldNotesRouteImport } from './routes/field-notes'
 import { Route as LieEconomyRouteImport } from './routes/lie-economy'
+import { Route as NuclearRouteImport } from './routes/nuclear'
 import { Route as StressTestRouteImport } from './routes/stress-test'
 import { Route as WorkRouteImport } from './routes/work'
 
@@ -66,6 +67,11 @@ const LieEconomyRoute = LieEconomyRouteImport.update({
   path: '/lie-economy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NuclearRoute = NuclearRouteImport.update({
+  id: '/nuclear',
+  path: '/nuclear',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const StressTestRoute = StressTestRouteImport.update({
   id: '/stress-test',
   path: '/stress-test',
@@ -87,6 +93,7 @@ export interface FileRoutesByFullPath {
   '/elements': typeof ElementsRoute
   '/field-notes': typeof FieldNotesRoute
   '/lie-economy': typeof LieEconomyRoute
+  '/nuclear': typeof NuclearRoute
   '/stress-test': typeof StressTestRoute
   '/work': typeof WorkRoute
 }
@@ -100,6 +107,7 @@ export interface FileRoutesByTo {
   '/elements': typeof ElementsRoute
   '/field-notes': typeof FieldNotesRoute
   '/lie-economy': typeof LieEconomyRoute
+  '/nuclear': typeof NuclearRoute
   '/stress-test': typeof StressTestRoute
   '/work': typeof WorkRoute
 }
@@ -114,6 +122,7 @@ export interface FileRoutesById {
   '/elements': typeof ElementsRoute
   '/field-notes': typeof FieldNotesRoute
   '/lie-economy': typeof LieEconomyRoute
+  '/nuclear': typeof NuclearRoute
   '/stress-test': typeof StressTestRoute
   '/work': typeof WorkRoute
 }
@@ -129,6 +138,7 @@ export interface FileRouteTypes {
     | '/elements'
     | '/field-notes'
     | '/lie-economy'
+    | '/nuclear'
     | '/stress-test'
     | '/work'
   fileRoutesByTo: FileRoutesByTo
@@ -142,6 +152,7 @@ export interface FileRouteTypes {
     | '/elements'
     | '/field-notes'
     | '/lie-economy'
+    | '/nuclear'
     | '/stress-test'
     | '/work'
   id:
@@ -155,6 +166,7 @@ export interface FileRouteTypes {
     | '/elements'
     | '/field-notes'
     | '/lie-economy'
+    | '/nuclear'
     | '/stress-test'
     | '/work'
   fileRoutesById: FileRoutesById
@@ -169,6 +181,7 @@ export interface RootRouteChildren {
   ElementsRoute: typeof ElementsRoute
   FieldNotesRoute: typeof FieldNotesRoute
   LieEconomyRoute: typeof LieEconomyRoute
+  NuclearRoute: typeof NuclearRoute
   StressTestRoute: typeof StressTestRoute
   WorkRoute: typeof WorkRoute
 }
@@ -238,6 +251,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LieEconomyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/nuclear': {
+      id: '/nuclear'
+      path: '/nuclear'
+      fullPath: '/nuclear'
+      preLoaderRoute: typeof NuclearRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/stress-test': {
       id: '/stress-test'
       path: '/stress-test'
@@ -265,6 +285,7 @@ const rootRouteChildren: RootRouteChildren = {
   ElementsRoute: ElementsRoute,
   FieldNotesRoute: FieldNotesRoute,
   LieEconomyRoute: LieEconomyRoute,
+  NuclearRoute: NuclearRoute,
   StressTestRoute: StressTestRoute,
   WorkRoute: WorkRoute,
 }

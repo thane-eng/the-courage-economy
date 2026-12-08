@@ -78,8 +78,8 @@ export function SiteHeader() {
             </a>
           ))}
           <Button asChild size="sm">
-            <a href={LINKS.amazon} target="_blank" rel="noreferrer">
-              Available on Amazon
+            <a href={LINKS.calendly} target="_blank" rel="noreferrer">
+              Book a call
             </a>
           </Button>
         </nav>
@@ -111,8 +111,8 @@ export function SiteHeader() {
             </a>
           ))}
           <Button asChild className="mt-6 w-full">
-            <a href={LINKS.amazon} target="_blank" rel="noreferrer">
-              Available on Amazon
+            <a href={LINKS.calendly} target="_blank" rel="noreferrer">
+              Book a call
             </a>
           </Button>
         </nav>
