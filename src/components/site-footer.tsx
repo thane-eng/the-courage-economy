@@ -2,14 +2,19 @@ import { CompassMark } from "@/components/compass";
 import { LINKS, SITE } from "@/lib/site";
 
 const FOOTER = [
-  { href: "/diagnostic", label: "Diagnostic" },
+  { href: "/diagnostic", label: "Tools" },
   { href: LINKS.inventory, label: "Lie Inventory" },
   { href: "/lie-economy", label: "Lie Economy" },
   { href: "/elements", label: "Five elements" },
   { href: "/book", label: "Book" },
+  { href: LINKS.amazon, label: "Buy on Amazon" },
   { href: "/field-notes", label: "Field notes" },
   { href: "/work", label: "Work" },
+  { href: "/nuclear", label: "Nuclear" },
+  { href: "/stress-test", label: "Stress Test" },
+  { href: "/downloads", label: "Downloads" },
   { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
   { href: LINKS.substack, label: "Substack" },
 ];
 

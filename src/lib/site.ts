@@ -109,13 +109,12 @@ export const OFFERS = [
 ] as const;
 
 export const NAV = [
-  { href: "/#idea", label: "The Idea" },
-  { href: "/diagnostic", label: "Tools" },
-  { href: "/book", label: "The Book" },
-  { href: "/field-notes", label: "Field Notes" },
-  { href: "/downloads", label: "Downloads" },
+  { href: "/#work", label: "How we work" },
+  { href: "/#proof", label: "Results" },
+  { href: "/nuclear", label: "Nuclear" },
   { href: "/stress-test", label: "Stress Test" },
-  { href: "/work", label: "The Work" },
+  { href: "/book", label: "The Book" },
+  { href: "/downloads", label: "Downloads" },
   { href: "/about", label: "About" },
 ] as const;
 
