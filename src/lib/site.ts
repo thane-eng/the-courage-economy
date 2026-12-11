@@ -78,6 +78,16 @@ export const OFFERS = [
   },
   {
     step: "02",
+    name: "Bad News Path Review",
+    time: "3 weeks · one area · up to 8 leaders",
+    price: "$7,500",
+    body: "A smaller first step. The diagnostic for up to 8 leaders, 3 confidential interviews, a trace of one recent problem that reached you late, a review of the escalation rules that slowed it, a short written readout, and a 2-hour session with you and your direct reports to agree the first change.",
+    cta: "Book a call",
+    href: LINKS.calendly,
+    external: true,
+  },
+  {
+    step: "03",
     name: "Courage Economy Readout",
     time: "3–4 weeks · about 15 leaders",
     price: "$12,500–$15,000",
@@ -87,7 +97,7 @@ export const OFFERS = [
     external: true,
   },
   {
-    step: "03",
+    step: "04",
     name: "Courage Economy Intervention",
     time: "6 months",
     price: "$45,000",
@@ -97,7 +107,7 @@ export const OFFERS = [
     external: true,
   },
   {
-    step: "04",
+    step: "05",
     name: "Courage Leadership Coaching",
     time: "Ongoing",
     price: "$7,500 / month",
