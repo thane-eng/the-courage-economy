@@ -134,22 +134,31 @@ export default defineEventHandler(async (event) => {
     .join("")
     .trim();
 
-  // Return only the sources the answer actually cites, renumbered in order of first use.
-  const order: number[] = [];
+  // Return only the sources the answer cites, one entry per document, numbered in order of first use.
+  const keyOf = (n: number) => `${found[n - 1].title}|${found[n - 1].date}`;
+  const docs: number[] = []; // first passage index (1-based) for each cited document
+  const docNumber = new Map<string, number>();
   for (const m of answer.matchAll(/\[(\d{1,2})\]/g)) {
     const n = Number(m[1]);
-    if (n >= 1 && n <= found.length && !order.includes(n)) order.push(n);
+    if (n < 1 || n > found.length) continue;
+    const key = keyOf(n);
+    if (!docNumber.has(key)) {
+      docs.push(n);
+      docNumber.set(key, docs.length);
+    }
   }
-  const renumbered = answer.replace(/\[(\d{1,2})\]/g, (all, d: string) => {
-    const idx = order.indexOf(Number(d));
-    return idx >= 0 ? `[${idx + 1}]` : "";
-  });
+  const renumbered = answer
+    .replace(/\[(\d{1,2})\]/g, (_all, d: string) => {
+      const n = Number(d);
+      return n >= 1 && n <= found.length ? `[${docNumber.get(keyOf(n))}]` : "";
+    })
+    .replace(/(\[\d{1,2}\])(?:\1)+/g, "$1");
 
   console.log(
     JSON.stringify({
       ask: true,
       q: last.content.slice(0, 300),
-      cited: order.length,
+      cited: docs.length,
       in: response.usage.input_tokens,
       cache: response.usage.cache_read_input_tokens,
       out: response.usage.output_tokens,
@@ -158,7 +167,7 @@ export default defineEventHandler(async (event) => {
 
   return {
     answer: renumbered,
-    sources: order.map((n, i) => {
+    sources: docs.map((n, i) => {
       const p = found[n - 1];
       return { n: i + 1, title: p.title, kind: p.kind, date: p.date, url: p.url };
     }),
