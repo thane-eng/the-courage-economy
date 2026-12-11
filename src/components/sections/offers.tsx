@@ -10,12 +10,12 @@ export function Offers() {
         <Reveal className="max-w-3xl">
           <p className="eyebrow">How we work</p>
           <h2 className="font-display mt-4 text-section tracking-display text-balance text-ink">
-            Four steps. Start where you are.
+            Five steps. Start where you are.
           </h2>
           <div className="rule-gold my-8" />
         </Reveal>
 
-        <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {OFFERS.map((o, i) => (
             <Reveal key={o.name} delay={i * 60}>
               <article className="flex h-full flex-col border border-rule p-7">
@@ -39,7 +39,9 @@ export function Offers() {
           <p>
             Most clients start with the Readout. It stands on its own, and the main time
             commitment for your leadership team is one half-day session. The Readout fee
-            is credited toward the Intervention if you start within 60 days.
+            is credited toward the Intervention if you start within 60 days. If you want
+            to start smaller, the Bad News Path Review looks at one area in three weeks,
+            and its fee is credited toward the Readout if you start within 60 days.
           </p>
         </Reveal>
 
