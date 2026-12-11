@@ -11,7 +11,7 @@ export const Route = createFileRoute("/nuclear")({
     pageHead({
       title: "Nuclear & Energy Operations",
       description:
-        "Test your scorecard before an event does. Incentive & Escalation Readout and Scorecard Stress Test for U.S. nuclear sites, built around the NRC traits of a positive safety culture.",
+        "Test your scorecard before an event does. Bad News Path Review, Incentive & Escalation Readout and Scorecard Stress Test for U.S. nuclear sites, built around the NRC traits of a positive safety culture.",
       path: "/nuclear",
     }),
 });
@@ -22,6 +22,15 @@ const TRAITS = [
   "Environment for Raising Concerns",
   "Questioning Attitude",
   "Problem Identification and Resolution",
+] as const;
+
+const PATH_REVIEW = [
+  "Courage Economy Diagnostic for up to 8 leaders",
+  "3 confidential interviews",
+  "A trace of one recent problem that reached you late",
+  "A review of the escalation rules that slowed it",
+  "A short written readout",
+  "A 2-hour session with you and your direct reports to agree the first change",
 ] as const;
 
 const READOUT = [
@@ -89,7 +98,27 @@ function NuclearPage() {
             ))}
           </ul>
 
-          <div className="mt-16 grid gap-6 lg:grid-cols-2">
+          <div className="mt-16 grid gap-6 lg:grid-cols-3">
+            <article className="flex flex-col rounded-2xl border border-rule/60 bg-stone-100 p-8">
+              <p className="text-sm tracking-wide text-gold uppercase">Start here</p>
+              <h2 className="font-display mt-2 text-2xl tracking-display text-ink">
+                Bad News Path Review
+              </h2>
+              <p className="font-display mt-4 text-3xl text-ink">$7,500</p>
+              <p className="mt-1 text-sm text-ink-soft">
+                3 weeks · one area · up to 8 leaders
+              </p>
+              <ul className="mt-6 flex-1 list-disc space-y-2 pl-5 text-body leading-relaxed text-ink-soft">
+                {PATH_REVIEW.map((r) => (
+                  <li key={r}>{r}</li>
+                ))}
+              </ul>
+              <p className="mt-6 border-t border-rule pt-4 text-sm text-ink-soft">
+                A smaller first step. The fee is credited toward the Tier 1 Readout if you
+                start within 60 days.
+              </p>
+            </article>
+
             <article className="flex flex-col rounded-2xl border border-rule/60 bg-stone-100 p-8">
               <p className="text-sm tracking-wide text-gold uppercase">Tier 1</p>
               <h2 className="font-display mt-2 text-2xl tracking-display text-ink">
